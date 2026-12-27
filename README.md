@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="header.svg" width="100%" alt="Nadir Sayed. Market finance student, M1 Financial Markets, ESCE Paris. Available for a summer internship, June to August 2027.">
+  <img src="header.svg" width="100%" alt="Nadir Sayed. Market finance student, M1 Financial Markets, ESCE Paris. Open to internships and apprenticeships.">
 </p>
 
-I study market finance and I like numbers that reconcile. Two finance internships taught me
-month-end closes, reconciliations and variance analysis. I now apply the same discipline to
-market positions: price them, explain the day's P&L, measure the risk, and write down every
-assumption.
+I study market finance and I like numbers that reconcile. Two internships, in accounting and
+in e-commerce, taught me month-end closes, reconciliations and variance analysis. I now apply
+the same discipline to market positions: price them, explain the day's P&L, measure the risk,
+and write down every assumption.
 
 ## Featured project
 
@@ -28,7 +28,8 @@ assumption.
       <br><br>
       <b>How it is built</b><br>
       Curves, calendars, pricers and risk written from scratch with numpy and scipy.
-      QuantLib is used only in the tests, as an independent cross-check.
+      QuantLib is used only in the tests, as an independent cross-check. My role: scope,
+      methods and decisions; code developed with an AI agent.
       <br><br>
       <a href="https://github.com/nadirsayed/minibook/tree/main/reports"><b>Daily reports</b></a> ·
       <a href="https://github.com/nadirsayed/minibook/blob/main/docs/methodology.md"><b>Methodology</b></a> ·
@@ -47,30 +48,28 @@ assumption.
 | Project | What it does | Tools | Status |
 |---|---|---|---|
 | [**minibook**](https://github.com/nadirsayed/minibook) | Daily valuation, Greeks, P&L explain, VaR/ES and PDF report for a seven-instrument book | Python, numpy, scipy, GitHub Actions | 🟢 Live, daily since Nov 2026 |
-| **Reconciliation tool** | Imports two extracts, matches them automatically and lists the breaks | Excel VBA, Power Query | 🟡 In progress |
 | **Pre-registered market log** | Timestamped probabilities ahead of Fed, ECB and BoJ decisions, compared with market pricing and scored with the Brier score. Simulation only, no real capital | Python, Git | 🟡 In progress |
 
 ## Toolbox
 
 - **Markets:** interest rate swaps, FX forwards, options and Greeks · zero curves, duration, DV01 · historical VaR, Expected Shortfall · P&L explain
 - **Banking and control:** bank balance sheet, liquidity (LCR, NSFR), Basel · month-end close, reconciliations, variance analysis, reporting
-- **Tools:** Python (pandas, numpy, matplotlib, automated tests) · Excel (Power Query, VBA) · Power BI (DAX) · Git and GitHub Actions
+- **Tools:** Python (pandas, numpy, matplotlib, automated tests) · Excel (pivot tables, XLOOKUP, SUMIFS, INDEX/MATCH) · Git and GitHub Actions · Power BI (Power Query, DAX) and SQL (basics)
 
 ## Background
 
 - **SAMOUH**, Casablanca (2026): finance and accounting intern. Month-end closes, bank
   reconciliations, budget variance control by project.
-- **The Kooples**, Paris (2025): reporting and performance analysis. Weekly Excel reporting
-  and variance analysis vs budget and prior year, on EUR 18.6m of revenue and 148,000 orders.
+- **The Kooples**, Paris (2025): e-commerce assistant intern. Weekly Excel reporting and
+  variance analysis vs targets and prior year.
 - **ESCE International Business School**, Paris: Programme Grande École, Financial Markets
   (graduating 2028). Exchange semester at **Kansai Gaidai University**, Osaka (Jan to May 2027).
   Science preparatory year at **Université de Montréal** (2022 to 2023).
-- Bloomberg Market Concepts · French and Arabic (native), English (C1, IELTS 7.0).
+- French and Arabic (native), English (C1, IELTS 7.0).
 
 ## Contact
 
-Open to a **summer internship, June to August 2027**, in market risk, product control,
-middle office or ALM/treasury (France, Morocco or abroad), then an end-of-studies
-internship from January 2028.
+Open to **internships and apprenticeships in finance** (France, Morocco or abroad). The role
+and dates are on my CV.
 
 [LinkedIn](https://www.linkedin.com/in/nadirsayed/)
